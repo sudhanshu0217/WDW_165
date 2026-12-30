@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f4;
+        }
+
+        /* BLOCK ELEMENT */
+        h1 {
+            display: block;
+            background-color: #154360;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* NAVIGATION MENU */
+        .navbar {
+            background-color: #2874a6;
+            padding: 15px;
+            overflow: auto;
+        }
+
+        /* FLOAT */
+        .logo {
+            float: left;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* INLINE-BLOCK */
+        .menu {
+            float: right;
+        }
+
+        .menu a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin-left: 5px;
+        }
+
+        .menu a:hover {
+            background-color: #154360;
+            border-radius: 5px;
+        }
+
+        /* INLINE */
+        .info span {
+            display: inline;
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* BLOCK */
+        .content {
+            display: block;
+            background-color: white;
+            padding: 25px;
+            margin: 20px;
+            border: 2px solid #2874a6;
+        }
+
+        /* FLOAT */
+        .box1 {
+            float: left;
+            width: 40%;
+            background-color: lightblue;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .box2 {
+            float: right;
+            width: 40%;
+            background-color: lightgreen;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* CLEAR */
+        .footer {
+            clear: both;
+            background-color: #154360;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>My Website</h1>
+
+    <!-- Navigation Menu -->
+    <div class="navbar">
+
+        <div class="logo">
+            MY WEBSITE
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <!-- Block Element -->
+    <div class="content">
+
+        <h2>Welcome to My Website</h2>
+
+        <p class="info">
+            This website demonstrates
+            <span>Block</span>,
+            <span>Inline</span>,
+            <span>Inline-block</span>,
+            <span>Float</span> and
+            <span>Clear</span> properties of CSS.
+        </p>
+
+    </div>
+
+    <!-- Float Elements -->
+    <div class="box1">
+        <h3>About Us</h3>
+        <p>This is the left floating box.</p>
+    </div>
+
+    <div class="box2">
+        <h3>Our Services</h3>
+        <p>This is the right floating box.</p>
+    </div>
+
+    <!-- Clear Property -->
+    <div class="footer">
+        <p>Copyright 2026 | My Website</p>
+    </div>
+
+</body>
+</html>
