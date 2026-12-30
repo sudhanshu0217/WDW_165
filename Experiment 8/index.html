@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Card</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+
+            /* Flexbox */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+        }
+
+        /* Profile Card */
+        .card {
+            width: 300px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px gray;
+
+            /* Flexbox */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Student Image */
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #2874a6;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: #154360;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #555;
+            margin: 8px;
+        }
+
+        .details {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-top: 15px;
+        }
+
+        .details p {
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #154360;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="sudh.jpg"
+             alt="Student Profile">
+
+        <h2>Sudhanshu Ranjan</h2>
+
+        <p>B.Tech Computer Science</p>
+
+        <p>First Year Student</p>
+
+        <div class="details">
+
+            <p><b>Roll No:</b> 08</p>
+
+            <p><b>Email:</b> killer@gmail.com</p>
+
+            <p><b>College:</b> ABC Institute</p>
+
+            <p><b>Skills:</b> HTML, CSS, Python</p>
+
+        </div>
+
+        <button>View Profile</button>
+
+    </div>
+
+</body>
+</html>
