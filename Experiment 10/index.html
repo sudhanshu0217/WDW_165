@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Navbar</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f4;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #154360;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        /* Website Logo */
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #f4d03f;
+        }
+
+        /* Search Box */
+        .search input {
+            padding: 8px;
+            border: none;
+            border-radius: 5px;
+            width: 150px;
+        }
+
+        /* Cart Button */
+        .cart button {
+            background-color: #f39c12;
+            color: white;
+            padding: 9px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        .content {
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .content h1 {
+            color: #154360;
+            margin-bottom: 15px;
+        }
+
+        /* TABLET RESPONSIVE */
+        @media (max-width: 900px) {
+
+            .navbar {
+                padding: 15px;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .search input {
+                width: 120px;
+            }
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 650px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .search input {
+                width: 220px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            ShopZone
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Search Products">
+        </div>
+
+        <div class="cart">
+            <button>Cart 🛒</button>
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <h1>Welcome to ShopZone</h1>
+
+        <p>Discover the best products at amazing prices!</p>
+
+    </div>
+
+</body>
+</html>
